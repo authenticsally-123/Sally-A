@@ -1,0 +1,125 @@
+{
+  "crop": "tomato",
+  "fieldSize": "",
+  "soilType": "loam",
+  "ph": "",
+  "npkRequirements": {
+    "nitrogen": 165,
+    "phosphorus": 58,
+    "potassium": 282.5
+  },
+  "recommendedFertilizers": {
+    "starter": {
+      "primary": {
+        "id": "npk-15-15-15",
+        "name": "NPK 15-15-15",
+        "npkContent": {
+          "n": 15,
+          "p": 15,
+          "k": 15
+        },
+        "costPerKg": 450,
+        "availability": "high",
+        "type": "synthetic",
+        "category": "all-purpose",
+        "description": "Balanced fertilizer widely available in Nigeria",
+        "applicationNotes": "Apply at planting or transplanting, suitable for most crops"
+      },
+      "secondary": {
+        "id": "cow-dung",
+        "name": "Cow Dung (Composted)",
+        "npkContent": {
+          "n": 2,
+          "p": 1,
+          "k": 2
+        },
+        "costPerKg": 60,
+        "availability": "high",
+        "type": "organic",
+        "category": "all-purpose",
+        "description": "Traditional organic fertilizer common in Nigerian farming",
+        "applicationNotes": "Apply well-composted manure 4-8 weeks before planting"
+      },
+      "totalCost": 211874.99999999997,
+      "efficiency": 1,
+      "amountPrimary": 359.11016949152537,
+      "amountSecondary": 837.9237288135593,
+      "description": "359.1 kg/ha NPK 15-15-15 + 837.9 kg/ha Cow Dung (Composted)"
+    },
+    "finisher": {
+      "primary": {
+        "id": "npk-15-15-15",
+        "name": "NPK 15-15-15",
+        "npkContent": {
+          "n": 15,
+          "p": 15,
+          "k": 15
+        },
+        "costPerKg": 450,
+        "availability": "high",
+        "type": "synthetic",
+        "category": "all-purpose",
+        "description": "Balanced fertilizer widely available in Nigeria",
+        "applicationNotes": "Apply at planting or transplanting, suitable for most crops"
+      },
+      "secondary": {
+        "id": "mop",
+        "name": "Muriate of Potash (MOP)",
+        "npkContent": {
+          "n": 0,
+          "p": 0,
+          "k": 60
+        },
+        "costPerKg": 420,
+        "availability": "high",
+        "type": "synthetic",
+        "category": "finisher",
+        "description": "Primary potassium source in Nigerian agriculture",
+        "applicationNotes": "Essential for fruit development and disease resistance, apply during reproductive stage"
+      },
+      "totalCost": 485100,
+      "efficiency": 1,
+      "amountPrimary": 770,
+      "amountSecondary": 330.00000000000006,
+      "description": "770.0 kg/ha NPK 15-15-15 + 330.0 kg/ha Muriate of Potash (MOP)"
+    }
+  },
+  "totalCost": 696975,
+  "applicationSchedule": {
+    "splits": 4,
+    "applications": [
+      {
+        "daysAfterPlanting": 0,
+        "timing": "At transplanting",
+        "fertilizerType": "NPK 15-15-15",
+        "amountPerHa": 359.11016949152537,
+        "totalAmount": 359.11016949152537,
+        "applicationMethod": "Basal application (broadcast and incorporate)"
+      },
+      {
+        "daysAfterPlanting": 21,
+        "timing": "3 weeks after transplanting",
+        "fertilizerType": "NPK 15-15-15",
+        "amountPerHa": 462,
+        "totalAmount": 462,
+        "applicationMethod": "Top-dress application (side-dress and cover lightly)"
+      },
+      {
+        "daysAfterPlanting": 42,
+        "timing": "6 weeks after transplanting (flowering)",
+        "fertilizerType": "NPK 15-15-15",
+        "amountPerHa": 308,
+        "totalAmount": 308,
+        "applicationMethod": "Top-dress application (side-dress and cover lightly)"
+      },
+      {
+        "daysAfterPlanting": 63,
+        "timing": "9 weeks after transplanting (fruit development)",
+        "fertilizerType": "NPK 15-15-15",
+        "amountPerHa": 308,
+        "totalAmount": 308,
+        "applicationMethod": "Top-dress application (side-dress and cover lightly)"
+      }
+    ]
+  }
+}
